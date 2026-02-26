@@ -1,0 +1,30 @@
+Hello, Iam sumanth, coming to about myself i recently graduated from SAU University with MS in CS. 
+looking actively for full-time oppurtunities and found the Tcs opputunity and felt like it is perfect for me.
+coming to my academics back in india, i did my bachelors from xxxxxxxxxxx in the same field computer science.
+from the day i started learning the technical stuff in java, the intrest for me in this field increased day by day.
+i have good knowledge on C, Java, Database,springboot.
+i did two projects during my academics.
+coming to my first project - it's a blood bank application.
+
+this project is about the details of a blood donars who wants to donate the blood.
+so what i have done here is i have created an android application where it allows the users who wants to donate thier blood by registering thier details.
+for the front end i have used javascript and i have used fields called name,phone no, email id, contact details etc.
+so when ever user opens the application, he/she can register with his details.
+the details which he entered will be stored in the database. i have used MySql database to store the details.
+so after a person who visits the website they can search for a donor details and for that i have also put a search option over there.
+i used java for the backend. and used Dbcon to connect to the database.
+in addition to that if a particular donar who already registered and wants to delete his profile after sometime, he can delete his profile as well.
+Basically here the CRUD operations comes into place.
+i:e; when a user enters his details and click on register the details will be inseretd into database.
+similarly he can update and delete his details.
+This is it works basically.
+
+Coming to my other project, i did a Travel Agency web Application.
+i did it in my 4-2 semester, so basically the idea behind this is, at the last semester many people in my university planned to go for a trip somewhere in southindia.
+so i got an idea that why shouldn't i do a project based on this, then i decided to do a travel agency web application.
+i have created a website using html and javascrpit.
+i have Hibernate to connect between java and database. used oracle database here. 
+
+
+
+
